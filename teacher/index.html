@@ -95,7 +95,7 @@ fbq('init', 'PIXEL_ID'); fbq('track', 'PageView');
       <div class="rk-card">
         <span class="rk-chip accent">03</span>
         <h3 class="rk-h3" style="font-size:17px;margin-top:12px">面倒な事務はオンライン完結</h3>
-        <p style="margin:10px 0 0;font-size:13px;color:var(--rk-ink-2)">欠席連絡・月謝回収は生徒管理システムで自動化。集金の督促や電話対応に追われることはありません。</p>
+        <p style="margin:10px 0 0;font-size:13px;color:var(--rk-ink-2)">月謝回収は生徒管理システムで自動化。集金の督促や電話対応に追われることはありません。</p>
       </div>
     </div>
     <div class="rk-card tint" style="margin-top:24px;display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
@@ -123,9 +123,9 @@ fbq('init', 'PIXEL_ID'); fbq('track', 'PageView');
         <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="rk-h3" style="font-size:17px">自宅で</h3><span class="rk-chip outline">固定費ゼロ</span></div>
         <p style="margin:10px 0 0;font-size:13px;color:var(--rk-ink-2)">ご自宅の一室で少人数から。週1〜2回、生活のリズムを崩さずに始められます。</p>
       </div>
-      <div class="rk-card tint">
-        <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="rk-h3" style="font-size:17px">レンタルスペースで</h3><span class="rk-chip">おすすめ</span></div>
-        <p style="margin:10px 0 0;font-size:13px;color:var(--rk-ink-2)">使う時間だけ借りるから固定費を最小化。小学校の近くなど、通いやすい立地を選べます。直営・加盟店の主力形態です。</p>
+      <div class="rk-card">
+        <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="rk-h3" style="font-size:17px">レンタルスペースで</h3></div>
+        <p style="margin:10px 0 0;font-size:13px;color:var(--rk-ink-2)">使う時間だけ借りるから固定費を最小化。小学校の近くなど、通いやすい立地を選べます。</p>
       </div>
       <div class="rk-card">
         <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="rk-h3" style="font-size:17px">自分のお店で</h3><span class="rk-chip outline">併設開校</span></div>
@@ -247,6 +247,16 @@ fbq('init', 'PIXEL_ID'); fbq('track', 'PageView');
       <div class="row">
         <label>ご紹介者<span class="opt">任意</span></label>
         <input type="text" name="referrer" placeholder="ご紹介の方がいればお名前をご記入ください">
+      </div>
+      <div class="row">
+        <label>面談希望日時<span class="opt">任意</span></label>
+        <select name="面談希望日時">
+          <option value="">選択してください</option>
+          <option value="平日 9:00〜11:00">平日 9:00〜11:00</option>
+          <option value="平日 11:00〜13:00">平日 11:00〜13:00</option>
+          <option value="平日 13:00〜15:00">平日 13:00〜15:00</option>
+          <option value="平日 15:00〜17:00">平日 15:00〜17:00</option>
+        </select>
       </div>
       <div class="row">
         <label>ご質問・ご相談<span class="opt">任意</span></label>
